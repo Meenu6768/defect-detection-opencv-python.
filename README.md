@@ -66,10 +66,7 @@ Contributions are what make the open source community such an amazing place to l
 - Make sure to mention the changes in your commit message and pull requests
 
 
-License
-----
 
-:copyright: Avishka Dambawinna #@zunu
 
 
 
